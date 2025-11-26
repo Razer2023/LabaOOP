@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="LR1">
+      <UniqueIdentifier>{427a00c5-2834-42ea-b4d4-acaee014f7ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LR2">
+      <UniqueIdentifier>{1a26a1df-2ac4-4725-8fca-cbed7d6b5a89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LR3">
+      <UniqueIdentifier>{b5ea94f9-5a2a-4168-bc31-9e4781858d4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LR4">
+      <UniqueIdentifier>{47ca1e35-a120-4a39-ba06-8d1eed2c617b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="1.cpp">
+      <Filter>LR1</Filter>
+    </ClCompile>
+    <ClCompile Include="2.cpp">
+      <Filter>LR1</Filter>
+    </ClCompile>
+    <ClCompile Include="2_1.cpp">
+      <Filter>LR2</Filter>
+    </ClCompile>
+    <ClCompile Include="2_2.cpp">
+      <Filter>LR2</Filter>
+    </ClCompile>
+    <ClCompile Include="3_1.cpp">
+      <Filter>LR3</Filter>
+    </ClCompile>
+    <ClCompile Include="3_2.cpp">
+      <Filter>LR3</Filter>
+    </ClCompile>
+    <ClCompile Include="4.cpp">
+      <Filter>LR4</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
